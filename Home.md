@@ -1,1 +1,1 @@
-Welcome to the RulesetEditorconfigConverter wiki.
+Welcome to the Ruleset Editor Config Converter.
