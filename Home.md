@@ -1,1 +1,1 @@
-Welcome to the Ruleset Editor Config Converter.
+Welcome to the Ruleset -> .editorconfig file converter.
